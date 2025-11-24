@@ -1,0 +1,5 @@
+{
+  "name": "Văn Phòng AI - Trợ Lý Soạn Thảo-L1",
+  "description": "Ứng dụng hỗ trợ soạn thảo văn bản, báo cáo, kế hoạch thông minh. Tự động phân tích mẫu và điền nội dung dựa trên chủ đề người dùng cung cấp bằng công nghệ Gemini AI.",
+  "requestFramePermissions": []
+}
